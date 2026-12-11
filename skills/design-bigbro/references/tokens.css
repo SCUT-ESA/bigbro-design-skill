@@ -1,0 +1,154 @@
+/*
+  Codex 风格双主题设计令牌表
+  组件样式统一消费 var(--cw-*)，深浅主题取值集中维护在此文件
+  通过在 html 根元素设置 data-theme="light" 或 data-theme="dark" 切换主题
+*/
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* 表面层级 */
+  --cw-surface-panel: #18181a;
+  --cw-surface: #202022;
+  --cw-surface-hover: #ffffff12;
+  --cw-ghost-bg: #ffffff08;
+  --cw-input: #ffffff0d;
+  --cw-field: #ffffff08;
+
+  /* 文字色阶 */
+  --cw-text: #f2f2f3;
+  --cw-text-muted: #a8abb3;
+  --cw-text-subtle: #ffffff59;
+
+  /* 边框与分割线 */
+  --cw-border: #ffffff1a;
+  --cw-border-strong: #ffffff33;
+  --cw-divider: #ffffff0f;
+  --cw-card-border: #ffffff14;
+
+  /* 强调色与状态色 */
+  --cw-accent: #d4af37;
+  --cw-accent-hover: #e4c458;
+  --cw-accent-soft: #d4af3724;
+  --cw-on-accent: #18181a;
+  --cw-success: #5fd08a;
+  --cw-success-soft: #5fd08a1f;
+  --cw-warning: #f0b46c;
+  --cw-warning-soft: #f0b46c1f;
+  --cw-danger: #f28b82;
+  --cw-danger-soft: #f28b821f;
+  --cw-danger-border: #f28b824d;
+
+  /* 中性控件与交互态 */
+  --cw-control-bg: #ffffff12;
+  --cw-control-hover: #ffffff1f;
+  --cw-control-border: #ffffff14;
+  --cw-control-text: #f2f2f2;
+  --cw-control-muted: #a3a3a3;
+  --cw-button-bg: #ffffff14;
+  --cw-button-hover: #ffffff21;
+  --cw-strong: #f2f2f2;
+  --cw-on-strong: #161616;
+  --cw-hover: #ffffff0d;
+  --cw-active: #ffffff17;
+  --cw-focus: #ffffff59;
+  --cw-selection: #3b82f647;
+
+  /* 菜单、浮层与提示 */
+  --cw-menu-bg: #262626;
+  --cw-menu-border: #ffffff1a;
+  --cw-menu-shadow: 0 16px 40px #00000066, 0 2px 8px #00000040;
+  --cw-item-hover: #ffffff14;
+  --cw-shadow-popover: 0 8px 24px #00000080;
+  --cw-card-shadow-hover: 0 10px 28px #00000059, 0 1px 3px #00000040;
+  --cw-tooltip-bg: #1a1b1d;
+  --cw-tooltip-text: #ffffff;
+  --cw-tooltip-shadow: 0 4px 12px #0004, 0 1px 3px #0003;
+
+  /* 圆角规格 */
+  --cw-radius-sm: 6px;
+  --cw-radius-md: 8px;
+  --cw-radius-lg: 12px;
+  --cw-radius-pill: 999px;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --cw-surface-panel: #f7f9fc;
+  --cw-surface: #ffffff;
+  --cw-surface-hover: #e5ecf4;
+  --cw-ghost-bg: #f7f9fc;
+  --cw-input: #edf2f7;
+  --cw-field: #ffffff;
+
+  --cw-text: #1c2b3b;
+  --cw-text-muted: #4b5d70;
+  --cw-text-subtle: #4b5d70;
+
+  --cw-border: #d3dde8;
+  --cw-border-strong: #a2b2c5;
+  --cw-divider: #0000000d;
+  --cw-card-border: #00000014;
+
+  --cw-accent: #245794;
+  --cw-accent-hover: #174575;
+  --cw-accent-soft: #e1ecf9;
+  --cw-on-accent: #ffffff;
+  --cw-success: #17633f;
+  --cw-success-soft: #e5f4eb;
+  --cw-warning: #82520d;
+  --cw-warning-soft: #fff3d8;
+  --cw-danger: #a32532;
+  --cw-danger-soft: #fce9ec;
+  --cw-danger-border: #ddadb2;
+
+  --cw-control-bg: #f1f1f1;
+  --cw-control-hover: #e8e8e8;
+  --cw-control-border: #0000000d;
+  --cw-control-text: #1f1f1f;
+  --cw-control-muted: #6b6b6b;
+  --cw-button-bg: #ededed;
+  --cw-button-hover: #e2e2e2;
+  --cw-strong: #1f1f1f;
+  --cw-on-strong: #ffffff;
+  --cw-hover: #0000000a;
+  --cw-active: #0000000f;
+  --cw-focus: #00000040;
+  --cw-selection: #0074f21c;
+
+  --cw-menu-bg: #ffffff;
+  --cw-menu-border: #00000012;
+  --cw-menu-shadow: 0 12px 32px #0000001c, 0 2px 6px #0000000f;
+  --cw-item-hover: #f1f1f1;
+  --cw-shadow-popover: 0 8px 24px #223a521f;
+  --cw-card-shadow-hover: 0 10px 28px #223a521a, 0 1px 3px #223a5214;
+  --cw-tooltip-bg: #1c2b3b;
+  --cw-tooltip-text: #ffffff;
+  --cw-tooltip-shadow: 0 8px 24px #223a521f;
+}
+
+:root {
+  background-color: var(--cw-surface-panel);
+  color: var(--cw-text);
+  accent-color: var(--cw-accent);
+}
+
+::selection {
+  background-color: var(--cw-selection);
+}
+
+:root :is(button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--cw-focus);
+  outline-offset: 2px;
+}
+
+@media (forced-colors: active) {
+  :root :is(button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline-color: Highlight;
+  }
+  ::selection {
+    background-color: Highlight;
+    color: HighlightText;
+  }
+}
